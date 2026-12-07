@@ -3,7 +3,6 @@
 <h3 align="center">📚 Estudante de Ciência da Computação 🎓</h3>
 <div align="center">
     <a href="mailto:erick.fschagas@gmail.com"> <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-    <a href="https://discord.com/users/1490391393091326093"> <img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a>
     <a href="https://www.linkedin.com/in/erick-chagas"> <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
 </div>
 
@@ -33,6 +32,7 @@ Sou apaixonado por tecnologia, programação, jogos, leitura e cinema. Tenho gra
           <kbd><b>🗄️ DBs</b></kbd>
           <br><br>
           <img width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" title="MySQL"/>
+          <img width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original-wordmark.svg" title="MariaDB"/>
           <img width="35px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" title="SQLite"/>
         </kbd>
       </td>
